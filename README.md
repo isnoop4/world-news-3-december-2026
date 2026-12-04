@@ -4,9 +4,10 @@
 [![rank](https://make.fun/badge/news-image-20261203/isnoop4/world-news-3-december-2026/rank.svg)](https://make.fun/bounty/news-image-20261203/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261203)
 [![reward](https://make.fun/badge/news-image-20261203/isnoop4/world-news-3-december-2026/reward.svg)](https://make.fun/bounty/news-image-20261203?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261203)
 
-One image that sums up the world's news of Thursday 3 December 2026 in 29 stories: twelve pictured tiles,
-each with a number, a place tag, a source tag and a short headline, and seventeen one-line briefs. The footer
-counts them by region: Europe 5, Americas 7, Asia 5, Middle East 3, Africa 2, science & markets 5, sport 2.
+One image that sums up the world's news of Thursday 3 December 2026 in 36 stories: twelve pictured tiles,
+each with a number, a place tag, a source tag and a short headline, and twenty-four briefs of a few words
+each, set large enough to read when the image is shown small. The footer counts them by region: Europe 5,
+Americas 6, Asia 5, Middle East 5, Africa 5, Oceania 3, science & markets 5, sport 2.
 
 ![The world's news in one day: Thursday 3 December 2026](entry.png)
 
@@ -14,7 +15,7 @@ counts them by region: Europe 5, Americas 7, Asia 5, Middle East 3, Africa 2, sc
 
 | # | Story | As reported on 3 December 2026 |
 |---|---|---|
-| 1 | Kyiv | A Russian strike hit a shopping centre in Kyiv's Obolon district on Thursday morning; the mayor said four people were killed, later reports said at least five (Reuters, NBC News). |
+| 1 | Kyiv | A Russian strike on a Kyiv shopping mall on Thursday killed four people (Reuters). |
 | 2 | Strait of Hormuz | Iran's Revolutionary Guards said a tanker hit a sea mine (Reuters). The label keeps it as their statement. |
 | 3 | Washington | Nvidia's chief executive testified to the US Senate Banking Committee and was pressed over advanced AI chips reaching China (Reuters). |
 | 4 | El Niño | The UN warned on Thursday that the current El Niño is the strongest recorded (AFP). |
@@ -26,23 +27,30 @@ counts them by region: Europe 5, Americas 7, Asia 5, Middle East 3, Africa 2, sc
 | 10 | Space | NASA's Europa Clipper completed its Earth gravity assist on its way to Jupiter (NASA). |
 | 11 | China | Kim Jong Un left Tianjin on Thursday, ending his first state visit to China (Reuters). |
 | 12 | Chess | Game eight of the world championship in Geneva was drawn on Thursday; Javokhir Sindarov leads Gukesh Dommaraju 5–3 (Chess.com). |
-| 13 | Mexico | President Claudia Sheinbaum said on Thursday that Mexican citizens are being recruited to fight in the Russia-Ukraine war (Reuters). |
-| 14 | Saudi Arabia | Syria's defence ministry said several Syrian officers were killed in an accident during a military exercise in Saudi Arabia on Thursday (Reuters). |
-| 15 | US jobs | Initial jobless claims fell to 181,000, the lowest since May 1969, the Labor Department said on Thursday (Reuters). |
-| 16 | Seoul | South Korea's Supreme Court upheld former first lady Kim Keon Hee's five-year prison term on Thursday (AP). |
-| 17 | Hong Kong | 28.9°C on Thursday, the hottest December day since records began in 1884 (AFP). |
-| 18 | Venezuela | Recovery from the earthquake will cost about $21.95 billion, the UN said on Thursday (Reuters). |
-| 19 | France | 2026 is the country's hottest year on record, Météo-France said on Thursday (Reuters). |
-| 20 | Health | Johnson & Johnson said on Thursday its bladder cancer therapy met the main goal of a late-stage trial (Reuters). |
-| 21 | Brazil | President Lula signed an executive order on Thursday for an airline aid package (Reuters). |
-| 22 | Argentina | The government announced on Thursday sanctions proceedings against four more entities over a Falklands oil project (Reuters). |
-| 23 | Indonesia | The rupiah fell to a fresh record low on Thursday (Reuters). |
-| 24 | Canada | CIBC, TD and RBC reported higher fourth-quarter profit on Thursday (Reuters). |
-| 25 | South Africa | President Ramaphosa said on Thursday the ball was in the Democratic Alliance's court over the coalition's future (Reuters). |
-| 26 | Britain | The government said on Thursday it would ban ransom payments by hospitals, councils, schools and critical infrastructure operators (Reuters). |
-| 27 | Russia | Moscow summoned the British and French ambassadors on Thursday over an alleged call transcript that London and Paris call fake (Reuters). |
-| 28 | Turkey | A magnitude 5.5 earthquake struck Corum province, the disaster agency AFAD said on Thursday (Reuters). |
-| 29 | Football | Brazil, Argentina, Italy and Spain reached the quarter-finals of the U-17 World Cup in Qatar (QNA). |
+| 13 | Fiji | Japan's foreign minister and Fiji's defence minister signed notes in Suva on 3 December for a 300 million yen grant to design naval infrastructure at Malau port (Japan's foreign ministry). |
+| 14 | Australia | The Governor-General announced on 3 December that the King had approved the Victoria Cross for Australia for David Anthony Hore, for gallantry in Afghanistan in 2010 (Governor-General's office). |
+| 15 | Australia | The regulator ASIC on Thursday fined the advisory firm Shaw and Partners A$2 million for leaking client deal information to the media (Reuters). |
+| 16 | Gaza | The US general heading the International Stabilization Force said on Thursday that up to 500 personnel would deploy to Gaza within 60 days (Reuters). |
+| 17 | Israel | Gadi Eisenkot's bid to form a government appeared back on track on Thursday after six allied lawmakers said they would negotiate with him directly (Reuters). |
+| 18 | Saudi Arabia | Syria's defence ministry said several Syrian officers were killed in an accident during a military exercise in Saudi Arabia on Thursday (Reuters). |
+| 19 | Turkey | A magnitude 5.5 earthquake struck Corum province, the disaster agency AFAD said on Thursday (Reuters). |
+| 20 | Nigeria | Dangote refinery shares slipped close to their listing price in early trade on Thursday, two days after their market debut (Reuters). |
+| 21 | Cameroon | The government projects a wider fiscal deficit in 2027 than in 2026, Reuters reported on Thursday (Reuters). |
+| 22 | DR Congo | The government unveiled 35 tax reforms on Thursday after a tax conference in Kinshasa (Reuters). |
+| 23 | South Africa | President Ramaphosa said on Thursday the ball was in the Democratic Alliance's court over the coalition's future (Reuters). |
+| 24 | Mexico | President Claudia Sheinbaum said on Thursday that Mexican citizens are being recruited to fight in the Russia-Ukraine war (Reuters). |
+| 25 | US jobs | Initial jobless claims fell to 181,000, the lowest since May 1969, the Labor Department said on Thursday (Reuters). |
+| 26 | Venezuela | Recovery from the earthquake will cost about $21.95 billion, the UN said on Thursday (Reuters). |
+| 27 | Brazil | President Lula signed an executive order on Thursday for an airline aid package (Reuters). |
+| 28 | Argentina | The government announced on Thursday sanctions proceedings against four more entities over a Falklands oil project (Reuters). |
+| 29 | Seoul | South Korea's Supreme Court upheld former first lady Kim Keon Hee's five-year prison term on Thursday (AP). |
+| 30 | Hong Kong | 28.9°C on Thursday, the hottest December day since records began in 1884 (AFP). |
+| 31 | Indonesia | The rupiah fell to a fresh record low on Thursday (Reuters). |
+| 32 | France | 2026 is the country's hottest year on record, Météo-France said on Thursday (Reuters). |
+| 33 | Britain | The government said on Thursday it would ban ransom payments by hospitals, councils, schools and critical infrastructure operators (Reuters). |
+| 34 | Russia | Moscow summoned the British and French ambassadors on Thursday over an alleged call transcript that London and Paris call fake (Reuters). |
+| 35 | Health | Johnson & Johnson said on Thursday its bladder cancer therapy met the main goal of a late-stage trial (Reuters). |
+| 36 | Football | Brazil, Argentina, Italy and Spain won their last-16 matches on 3 December to reach the quarter-finals of the U-17 World Cup (FIFA). |
 
 ## How it is made
 
