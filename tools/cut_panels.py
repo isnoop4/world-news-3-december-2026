@@ -1,40 +1,58 @@
 #!/usr/bin/env python3
-"""Cut the six text-free pictures for poster.svg out of the picture sheet.
+"""Cut the twelve text-free pictures for poster.svg out of the two picture sheets.
 
-Usage: python3 tools/cut_panels.py <sheet.png> <art-dir>
+Usage: python3 tools/cut_panels.py <sheet-1.png> <sheet-2.png> <art-dir>
 
-The sheet is a 1920x1280 drawing of six flat scenes with no lettering, generated for this entry.
-Each scene is cropped to the tile's picture area (494x166, saved at twice that size) and one slip in
-the sheet is repaired: the flag in the Kyiv scene had vertical stripes, Ukraine's are horizontal.
+Each sheet is a 1920x1280 drawing of six flat scenes with no lettering, generated for this entry:
+sheet 1 for the first six stories (round 1), sheet 2 for the six tiles added in round 3, drawn to match.
+Every scene is cropped to the tile's picture shape (241x92, saved at twice that size) and one slip in
+sheet 1 is repaired: the flag in the Kyiv scene had vertical stripes, Ukraine's are horizontal.
 """
 import sys
 from PIL import Image, ImageDraw
 
-sheet, out = sys.argv[1], sys.argv[2].rstrip("/")
-W, H = 988, 332
-im = Image.open(sheet).convert("RGB")
-assert im.size == (1920, 1280), im.size
-draw = ImageDraw.Draw(im)
+sheet1, sheet2, out = sys.argv[1], sys.argv[2], sys.argv[3].rstrip("/")
+W, H = 482, 184          # twice the 241x92 picture area of a tile
+BOX_W, BOX_H = 880, 336  # the same shape on the sheet
+
+
+def cut(im, name, left, top):
+    box = (left, top, left + BOX_W, top + BOX_H)
+    im.crop(box).resize((W, H), Image.LANCZOS).save(f"{out}/{name}.png", optimize=True)
+
+
+first = Image.open(sheet1).convert("RGB")
+assert first.size == (1920, 1280), first.size
+draw = ImageDraw.Draw(first)
 
 # Kyiv flag: paint the sky back over it, then blue over yellow on the same pole.
-sky = im.getpixel((450, 240))
+sky = first.getpixel((450, 240))
 draw.rectangle([384, 240, 432, 292], fill=sky)
 draw.rectangle([384, 246, 428, 266], fill=(0, 87, 183))
 draw.rectangle([384, 266, 428, 286], fill=(255, 215, 0))
 
-# name, left, top, right, bottom on the sheet; each box is 880x296, the tile's shape.
-boxes = [
-    ("kyiv", 53, 123, 933, 419),
-    ("hormuz", 988, 120, 1868, 416),
-    ("senate", 53, 510, 933, 806),
-    ("space", 53, 928, 933, 1224),
-    ("paris", 988, 940, 1868, 1236),
-]
-for name, left, top, right, bottom in boxes:
-    im.crop((left, top, right, bottom)).resize((W, H), Image.LANCZOS).save(f"{out}/{name}.png", optimize=True)
+# name, left, top of each 880x336 box on sheet 1
+for name, left, top in [
+    ("kyiv", 53, 83),
+    ("hormuz", 988, 83),
+    ("senate", 53, 500),
+    ("climate", 988, 490),
+    ("space", 53, 900),
+    ("paris", 988, 905),
+]:
+    cut(first, name, left, top)
 
-# Climate keeps its whole globe, sun and thermometer; the Hong Kong figure sits beside it in the tile.
-left, top, right, bottom = 1120, 469, 1790, 837
-width = round((right - left) * H / (bottom - top))
-im.crop((left, top, right, bottom)).resize((width, H), Image.LANCZOS).save(f"{out}/climate.png", optimize=True)
-print("climate picture", width, "x", H)
+second = Image.open(sheet2).convert("RGB")
+assert second.size == (1920, 1280), second.size
+
+# name, left, top of each 880x336 box on sheet 2
+for name, left, top in [
+    ("india", 57, 78),
+    ("ethiopia", 983, 68),
+    ("bitcoin", 57, 480),
+    ("whale", 983, 492),
+    ("train", 57, 893),
+    ("chess", 983, 902),
+]:
+    cut(second, name, left, top)
+print("cut 12 pictures at", W, "x", H)
