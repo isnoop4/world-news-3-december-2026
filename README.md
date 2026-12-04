@@ -5,7 +5,7 @@
 [![reward](https://make.fun/badge/news-image-20261203/isnoop4/world-news-3-december-2026/reward.svg)](https://make.fun/bounty/news-image-20261203?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261203)
 
 One image that sums up the world's news of Thursday 3 December 2026: six pictured stories from five
-regions and fields, each with a place tag and a two-line label, plus three more in an "also today" strip.
+regions and fields, each with a place tag and a two-line label, plus two more in an "also today" strip.
 
 ![The world's news in one day: Thursday 3 December 2026](entry.png)
 
@@ -19,7 +19,7 @@ regions and fields, each with a place tag and a two-line label, plus three more 
 | Climate | The UN weather agency said this El Niño is the strongest on record (UN News). Hong Kong reached 28.9°C, its hottest December day on record (AFP). |
 | Space | NASA's Europa Clipper flew past Earth for a gravity assist on its way to Jupiter (AP, NASASpaceflight). |
 | Paris | Denmark and France signed a declaration on nuclear deterrence cooperation (Élysée, Reuters). |
-| Also today | Kim Jong Un's state visit to China ended (Reuters); Germany summoned Russia's ambassador (BBC, Reuters); South Korea's Supreme Court upheld former first lady Kim Keon Hee's five-year prison term (Reuters). |
+| Also today | Kim Jong Un's first state visit to China ended (Reuters); South Korea's Supreme Court upheld former first lady Kim Keon Hee's five-year prison term (Reuters). |
 
 ## How it is made
 

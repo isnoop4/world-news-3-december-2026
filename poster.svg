@@ -76,9 +76,9 @@
     <text x="16" y="242" font-size="35" font-weight="700" fill="#111111">French nuclear deterrence</text>
   </svg>
 
-  <!-- Also today: three more stories of the day, text only -->
+  <!-- Also today: two more stories of the day, text only -->
   <rect x="12" y="950" width="1000" height="62" fill="#1c2c47"/>
   <rect x="12" y="950" width="10" height="62" fill="#ffd166"/>
-  <text x="34" y="977" font-size="22" font-weight="700" fill="#ffffff"><tspan fill="#ffd166" letter-spacing="1">ALSO TODAY</tspan>  Kim Jong Un ends state visit to China  •  Germany summons Russia's envoy</text>
+  <text x="34" y="977" font-size="22" font-weight="700" fill="#ffffff"><tspan fill="#ffd166" letter-spacing="1">ALSO TODAY</tspan>  Kim Jong Un ends his first state visit to China</text>
   <text x="34" y="1004" font-size="22" font-weight="700" fill="#ffffff">Seoul: top court upholds ex-first lady Kim Keon Hee's five-year prison term</text>
 </svg>
