@@ -1,7 +1,7 @@
 // make.fun news-image-20261203: "Sum up 3 December's world news in one image".
 //
 // The picture is entry.png beside this file: a poster for Thursday 3 December 2026 drawn in poster.svg
-// (six pictured stories plus an "also today" strip) and rendered once with tools/render.sh.
+// (six pictured stories plus an "also today" strip of nine more) and rendered once with tools/render.sh.
 // This program only delivers it: no network, no randomness, so two runs write the same bytes.
 
 import { createHash } from "node:crypto";

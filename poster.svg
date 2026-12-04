@@ -8,77 +8,89 @@
   <text x="1012" y="44" font-size="24" font-weight="700" fill="#9fb3cc" text-anchor="end" letter-spacing="2">THE WORLD'S NEWS IN ONE DAY</text>
   <text x="34" y="134" font-size="96" font-weight="700" fill="#ffffff" textLength="978" lengthAdjust="spacingAndGlyphs">3 DECEMBER 2026</text>
 
+  <!-- Six pictured stories. Each tile: picture 148 px high (cropped evenly top and bottom), label 88 px. -->
+
   <!-- 1. Kyiv: Russian strike on a shopping mall -->
-  <svg x="12" y="158" width="494" height="254" viewBox="0 0 494 254">
-    <image href="art/kyiv.png" width="494" height="166"/>
+  <svg x="12" y="150" width="494" height="236" viewBox="0 0 494 236">
+    <image href="art/kyiv.png" width="494" height="148" preserveAspectRatio="xMidYMid slice"/>
     <rect x="10" y="8" width="170" height="28" rx="4" fill="#000000" fill-opacity="0.7"/>
     <text x="20" y="29" font-size="19" font-weight="700" fill="#ffffff" letter-spacing="1">KYIV, UKRAINE</text>
-    <rect y="166" width="494" height="88" fill="#ffffff"/>
-    <text x="16" y="203" font-size="35" font-weight="700" fill="#111111"><tspan fill="#c1121f">Kyiv:</tspan> Russian strike on</text>
-    <text x="16" y="242" font-size="35" font-weight="700" fill="#111111">mall kills at least four</text>
+    <rect y="148" width="494" height="88" fill="#ffffff"/>
+    <text x="16" y="185" font-size="35" font-weight="700" fill="#111111"><tspan fill="#c1121f">Kyiv:</tspan> Russian strike on</text>
+    <text x="16" y="224" font-size="35" font-weight="700" fill="#111111">mall kills at least four</text>
   </svg>
 
   <!-- 2. Strait of Hormuz: tanker hits a sea mine, Iran's Revolutionary Guards say -->
-  <svg x="518" y="158" width="494" height="254" viewBox="0 0 494 254">
-    <image href="art/hormuz.png" width="494" height="166"/>
+  <svg x="518" y="150" width="494" height="236" viewBox="0 0 494 236">
+    <image href="art/hormuz.png" width="494" height="148" preserveAspectRatio="xMidYMid slice"/>
     <rect x="10" y="8" width="216" height="28" rx="4" fill="#000000" fill-opacity="0.7"/>
     <text x="20" y="29" font-size="19" font-weight="700" fill="#ffffff" letter-spacing="1">STRAIT OF HORMUZ</text>
-    <rect y="166" width="494" height="88" fill="#ffffff"/>
-    <text x="16" y="203" font-size="35" font-weight="700" fill="#111111"><tspan fill="#c1121f">Hormuz:</tspan> tanker hits sea</text>
-    <text x="16" y="242" font-size="35" font-weight="700" fill="#111111">mine, Iran's Guards say</text>
+    <rect y="148" width="494" height="88" fill="#ffffff"/>
+    <text x="16" y="185" font-size="35" font-weight="700" fill="#111111"><tspan fill="#c1121f">Hormuz:</tspan> tanker hits sea</text>
+    <text x="16" y="224" font-size="35" font-weight="700" fill="#111111">mine, Iran's Guards say</text>
   </svg>
 
   <!-- 3. Washington: US senators question Nvidia's chief over AI chips reaching China -->
-  <svg x="12" y="422" width="494" height="254" viewBox="0 0 494 254">
-    <image href="art/senate.png" width="494" height="166"/>
-    <rect x="322" y="130" width="162" height="28" rx="4" fill="#000000" fill-opacity="0.7"/>
-    <text x="332" y="151" font-size="19" font-weight="700" fill="#ffffff" letter-spacing="1">WASHINGTON</text>
-    <rect y="166" width="494" height="88" fill="#ffffff"/>
-    <text x="16" y="203" font-size="35" font-weight="700" fill="#111111"><tspan fill="#c1121f">US Senate</tspan> grills Nvidia</text>
-    <text x="16" y="242" font-size="35" font-weight="700" fill="#111111">chief over chips to China</text>
+  <svg x="12" y="392" width="494" height="236" viewBox="0 0 494 236">
+    <image href="art/senate.png" width="494" height="148" preserveAspectRatio="xMidYMid slice"/>
+    <rect x="322" y="112" width="162" height="28" rx="4" fill="#000000" fill-opacity="0.7"/>
+    <text x="332" y="133" font-size="19" font-weight="700" fill="#ffffff" letter-spacing="1">WASHINGTON</text>
+    <rect y="148" width="494" height="88" fill="#ffffff"/>
+    <text x="16" y="185" font-size="35" font-weight="700" fill="#111111"><tspan fill="#c1121f">US Senate</tspan> grills Nvidia</text>
+    <text x="16" y="224" font-size="35" font-weight="700" fill="#111111">chief over chips to China</text>
   </svg>
 
   <!-- 4. Climate: UN weather agency on the strongest El Nino on record; Hong Kong's December heat record -->
-  <svg x="518" y="422" width="494" height="254" viewBox="0 0 494 254">
-    <rect width="494" height="166" fill="#c3deee"/>
-    <image href="art/climate.png" x="0" y="0" width="302" height="166"/>
-    <rect x="46" y="86" width="112" height="26" rx="4" fill="#000000" fill-opacity="0.7"/>
-    <text x="102" y="106" font-size="19" font-weight="700" fill="#ffffff" text-anchor="middle" letter-spacing="1">EL NIÑO</text>
-    <rect x="312" y="8" width="172" height="150" rx="8" fill="#1b1b1b"/>
-    <text x="398" y="36" font-size="20" font-weight="700" fill="#ffd166" text-anchor="middle" letter-spacing="1">HONG KONG</text>
-    <text x="398" y="88" font-size="48" font-weight="700" fill="#ffffff" text-anchor="middle">28.9°C</text>
-    <text x="398" y="120" font-size="18" font-weight="700" fill="#ffffff" text-anchor="middle">hottest December</text>
-    <text x="398" y="143" font-size="18" font-weight="700" fill="#ffffff" text-anchor="middle">day on record</text>
-    <rect y="166" width="494" height="88" fill="#ffffff"/>
-    <text x="16" y="203" font-size="35" font-weight="700" fill="#111111"><tspan fill="#c1121f">UN warns:</tspan> strongest</text>
-    <text x="16" y="242" font-size="35" font-weight="700" fill="#111111">El Niño on record</text>
+  <svg x="518" y="392" width="494" height="236" viewBox="0 0 494 236">
+    <rect width="494" height="148" fill="#c3deee"/>
+    <image href="art/climate.png" x="0" y="0" width="302" height="148" preserveAspectRatio="xMidYMid slice"/>
+    <rect x="46" y="76" width="112" height="26" rx="4" fill="#000000" fill-opacity="0.7"/>
+    <text x="102" y="96" font-size="19" font-weight="700" fill="#ffffff" text-anchor="middle" letter-spacing="1">EL NIÑO</text>
+    <rect x="312" y="8" width="172" height="132" rx="8" fill="#1b1b1b"/>
+    <text x="398" y="34" font-size="20" font-weight="700" fill="#ffd166" text-anchor="middle" letter-spacing="1">HONG KONG</text>
+    <text x="398" y="82" font-size="48" font-weight="700" fill="#ffffff" text-anchor="middle">28.9°C</text>
+    <text x="398" y="109" font-size="18" font-weight="700" fill="#ffffff" text-anchor="middle">hottest December</text>
+    <text x="398" y="131" font-size="18" font-weight="700" fill="#ffffff" text-anchor="middle">day on record</text>
+    <rect y="148" width="494" height="88" fill="#ffffff"/>
+    <text x="16" y="185" font-size="35" font-weight="700" fill="#111111"><tspan fill="#c1121f">UN warns:</tspan> strongest</text>
+    <text x="16" y="224" font-size="35" font-weight="700" fill="#111111">El Niño on record</text>
   </svg>
 
   <!-- 5. Space: NASA's Europa Clipper flies past Earth for a gravity assist on its way to Jupiter -->
-  <svg x="12" y="686" width="494" height="254" viewBox="0 0 494 254">
-    <image href="art/space.png" width="494" height="166"/>
+  <svg x="12" y="634" width="494" height="236" viewBox="0 0 494 236">
+    <image href="art/space.png" width="494" height="148" preserveAspectRatio="xMidYMid slice"/>
     <rect x="10" y="8" width="158" height="28" rx="4" fill="#000000" fill-opacity="0.7"/>
     <text x="20" y="29" font-size="19" font-weight="700" fill="#ffffff" letter-spacing="1">EARTH FLYBY</text>
-    <rect x="388" y="100" width="96" height="26" rx="4" fill="#000000" fill-opacity="0.7"/>
-    <text x="436" y="119" font-size="17" font-weight="700" fill="#ffd166" text-anchor="middle" letter-spacing="1">JUPITER</text>
-    <rect y="166" width="494" height="88" fill="#ffffff"/>
-    <text x="16" y="203" font-size="35" font-weight="700" fill="#111111"><tspan fill="#c1121f">NASA's</tspan> Europa Clipper</text>
-    <text x="16" y="242" font-size="35" font-weight="700" fill="#111111">slingshots past Earth</text>
+    <rect x="388" y="91" width="96" height="26" rx="4" fill="#000000" fill-opacity="0.7"/>
+    <text x="436" y="110" font-size="17" font-weight="700" fill="#ffd166" text-anchor="middle" letter-spacing="1">JUPITER</text>
+    <rect y="148" width="494" height="88" fill="#ffffff"/>
+    <text x="16" y="185" font-size="35" font-weight="700" fill="#111111"><tspan fill="#c1121f">NASA's</tspan> Europa Clipper</text>
+    <text x="16" y="224" font-size="35" font-weight="700" fill="#111111">slingshots past Earth</text>
   </svg>
 
   <!-- 6. Paris: Denmark and France sign a declaration on nuclear deterrence cooperation -->
-  <svg x="518" y="686" width="494" height="254" viewBox="0 0 494 254">
-    <image href="art/paris.png" width="494" height="166"/>
+  <svg x="518" y="634" width="494" height="236" viewBox="0 0 494 236">
+    <image href="art/paris.png" width="494" height="148" preserveAspectRatio="xMidYMid slice"/>
     <rect x="10" y="8" width="86" height="28" rx="4" fill="#000000" fill-opacity="0.7"/>
     <text x="20" y="29" font-size="19" font-weight="700" fill="#ffffff" letter-spacing="1">PARIS</text>
-    <rect y="166" width="494" height="88" fill="#ffffff"/>
-    <text x="16" y="203" font-size="35" font-weight="700" fill="#111111"><tspan fill="#c1121f">Denmark</tspan> signs up to</text>
-    <text x="16" y="242" font-size="35" font-weight="700" fill="#111111">French nuclear deterrence</text>
+    <rect y="148" width="494" height="88" fill="#ffffff"/>
+    <text x="16" y="185" font-size="35" font-weight="700" fill="#111111"><tspan fill="#c1121f">Denmark</tspan> signs up to</text>
+    <text x="16" y="224" font-size="35" font-weight="700" fill="#111111">French nuclear deterrence</text>
   </svg>
 
-  <!-- Also today: two more stories of the day, text only -->
-  <rect x="12" y="950" width="1000" height="62" fill="#1c2c47"/>
-  <rect x="12" y="950" width="10" height="62" fill="#ffd166"/>
-  <text x="34" y="977" font-size="22" font-weight="700" fill="#ffffff"><tspan fill="#ffd166" letter-spacing="1">ALSO TODAY</tspan>  Kim Jong Un ends his first state visit to China</text>
-  <text x="34" y="1004" font-size="22" font-weight="700" fill="#ffffff">Seoul: top court upholds ex-first lady Kim Keon Hee's five-year prison term</text>
+  <!-- Also today: nine more stories of the day from other regions and fields, text only, two columns -->
+  <rect x="12" y="878" width="1000" height="134" fill="#1c2c47"/>
+  <rect x="12" y="878" width="10" height="134" fill="#ffd166"/>
+  <g font-size="19" font-weight="700" fill="#ffffff">
+    <text x="34" y="901" fill="#ffd166" letter-spacing="3">ALSO TODAY, AROUND THE WORLD</text>
+    <text x="34" y="927"><tspan fill="#ffd166">INDIA</tspan>  Upper house approves bigger parliament</text>
+    <text x="34" y="953"><tspan fill="#ffd166">ETHIOPIA</tspan>  MPs approve presidential system</text>
+    <text x="34" y="979"><tspan fill="#ffd166">MEXICO</tspan>  President: citizens recruited for Ukraine war</text>
+    <text x="34" y="1005"><tspan fill="#ffd166">SAUDI ARABIA</tspan>  Syrian officers die in drill accident</text>
+    <text x="528" y="901"><tspan fill="#ffd166">MARKETS</tspan>  Bitcoin sinks 12% to two-year low</text>
+    <text x="528" y="927"><tspan fill="#ffd166">US JOBS</tspan>  Jobless claims lowest since 1969</text>
+    <text x="528" y="953"><tspan fill="#ffd166">CHINA</tspan>  Kim Jong Un ends first state visit</text>
+    <text x="528" y="979"><tspan fill="#ffd166">SEOUL</tspan>  Kim Keon Hee's five-year term upheld</text>
+    <text x="528" y="1005"><tspan fill="#ffd166">CHESS</tspan>  Sindarov leads Gukesh 5–3 in title match</text>
+  </g>
 </svg>
